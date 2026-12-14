@@ -29,7 +29,7 @@
 
         <div class="form-field">
           <label for="phone">Phone Number</label>
-          <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="\+?[0-9\s().-]{7,20}" title="Use 7 to 20 digits, spaces, or phone punctuation." required>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="\+?[0-9 ]{7,20}" title="Use 7 to 20 digits, optionally with a leading plus sign and spaces." required>
         </div>
 
         <div class="form-field">
